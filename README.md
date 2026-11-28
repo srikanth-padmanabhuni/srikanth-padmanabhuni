@@ -1,7 +1,7 @@
 <h1 align="center"> Hi, <img align="center" src="https://raw.githubusercontent.com/MartinHeinz/MartinHeinz/master/wave.gif" width="48"> I'm Srikanth Padmanabhuni </h1>
 
 <p align="center">
-  <img src="https://media.licdn.com/dms/image/v2/D4D03AQH1rMQkg1Yjcg/profile-displayphoto-scale_200_200/B4DZ9eV8wNJsAc-/0/1783994240648?e=1797465600&v=beta&t=u3ycKptlIiDaayy2x3YnAjNUapsiGfn084pxIZrXbj0" width="100%" title="Srikanth Padmanabhuni">
+  <img src="https://drive.google.com/file/d/109f2DYPehpfdxTWjljHmSUmR2RKMpgKm/view?usp=sharing" width="100%" title="Srikanth Padmanabhuni">
 <span style="color: blue;"> <b> A Enthusiastic Full Stack Developer </b></span> <br/>
 <img src="https://img.icons8.com/external-flat-juicy-fish/48/000000/external-developer-devops-flat-flat-juicy-fish-2.png"/>
 </p>
