@@ -1,7 +1,7 @@
 <h1 align="center"> Hi, <img align="center" src="https://raw.githubusercontent.com/MartinHeinz/MartinHeinz/master/wave.gif" width="48"> I'm Srikanth Padmanabhuni </h1>
 
 <p align="center">
-  <img src="https://storage.googleapis.com/myanatomy-main/questionImagesd8e722c6-c874-4644-8510-de8add7194c5_USER-RecruiterCopy_ITEM-Sri.jpeg" width="100%" title="Srikanth Padmanabhuni">
+  <img src="https://media.licdn.com/dms/image/v2/D4D03AQH1rMQkg1Yjcg/profile-displayphoto-scale_200_200/B4DZ9eV8wNJsAc-/0/1783994240648?e=1797465600&v=beta&t=u3ycKptlIiDaayy2x3YnAjNUapsiGfn084pxIZrXbj0" width="100%" title="Srikanth Padmanabhuni">
 <span style="color: blue;"> <b> A Enthusiastic Full Stack Developer </b></span> <br/>
 <img src="https://img.icons8.com/external-flat-juicy-fish/48/000000/external-developer-devops-flat-flat-juicy-fish-2.png"/>
 </p>
@@ -9,7 +9,7 @@
 
 <h3> :blush: Briefly </h3>
 <hr/>
-- 🔭 I’m currently working on <b>Java Spring Boot & Microservices, Angular, Hibernate, REST APIs, NodeJs, Mockito, Karma Jasmine</b> <br/>
+- 🔭 I’m currently working on <b>Java Spring Boot & Microservices, Angular, Hibernate, REST APIs, NodeJs, Mockito, Karma Jasmine, ExtJs, Python</b> <br/>
 - 🌱 I’m currently learning <b>AWS, ML</b> <br/>
 - 👯 I’m looking to collaborate on <b>Freelancing opportunities.</b> <br/>
 - 📫 How to reach me: sripadmanabhuni.freelancing@gmail.com <br/>
